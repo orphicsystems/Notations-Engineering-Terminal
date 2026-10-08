@@ -13,6 +13,7 @@ This is the distinct `atomtrapping/Notations-Engineering-Terminal` repository, n
 - [Reports](reports/grokbot/README.md): real, author-attributed engineering-lead reports.
 - [Meetings](meetings/README.md): agendas and actual meeting records.
 - [Context](context/README.md): curated, source-linked working context.
+- [NCP local evaluation](docs/quickstart.md): commands from the supplied Control Protocol README, run from an NCP checkout.
 - [Archive](archive/README.md): provenance and superseded-record references.
 - [Migration record](archive/2026-10-08-coordination-hub-migration.md): source snapshot and location changes.
 

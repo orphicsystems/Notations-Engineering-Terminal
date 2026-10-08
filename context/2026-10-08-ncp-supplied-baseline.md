@@ -1,6 +1,6 @@
 # NCP files supplied 8 October 2026
 
-Six files were uploaded into this Cloud Agent session after `gh repo clone` could not see `atomtrapping/Notations-Control-Protocol`. They are not a git checkout. No commit SHA was attached to the upload. The `src/` tree, tests, and `docs/` were not included, so `net doctor`, `pytest`, and the README quickstart were not run.
+Six files were uploaded into this Cloud Agent session after `gh repo clone` could not see `atomtrapping/Notations-Control-Protocol`. They are not a git checkout. No commit SHA was attached to the upload. The `src/` tree and tests were not included, so `net doctor` and `pytest` were not run. The local evaluation procedure is now in [the hub quickstart](../docs/quickstart.md).
 
 Hub baseline for this note: `atomtrapping/Notations-Engineering-Terminal` `main` `1ae14febf66ed194bca46ab950de53cd1e9438b5`.
 
