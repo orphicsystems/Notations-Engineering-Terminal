@@ -22,6 +22,6 @@ The coordination exchange now lives on this repository's `main` branch. Link eve
 
 Documents do not create authority. Keep the existing report-only boundaries and approval gates. Do not place credentials, secrets, raw email, or unnecessary personal information here. This migration activates no bots, workflows, schedules, paid inference, or new access.
 
-The private [DevLogs folder](https://drive.google.com/drive/folders/1Gj5Y42MNs7VZ3W3IKbfLPI4I46ff4AfO) holds daily progress views and author-separated copies of actual reports. Versioned GitHub instructions and reports are the operational source of truth. The link grants no access; this setup changes no sharing.
+The private [DevLogs folder](https://drive.google.com/drive/folders/1Gj5Y42MNs7VZ3W3IKbfLPI4I46ff4AfO) holds daily progress views with links to final reports in this hub. Final engineering-lead reports are published only in Engineering Terminal; do not copy them to NOS or Drive. Versioned GitHub instructions and reports are the operational source of truth. The link grants no access; this setup changes no sharing.
 
 An empty records directory means no records have been published here yet. Do not infer agent receipt, execution, success, or runtime health from this hub's creation or from silence.
