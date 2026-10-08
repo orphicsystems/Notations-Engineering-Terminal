@@ -4,6 +4,6 @@ Publish only real engineering-lead reports here as `YYYY-MM-DDTHHMMSSZ.md`, with
 
 Preserve author, actual UTC timestamp, work period, instruction reference, full implementation and publication SHAs, evidence, limitations, and missing results. Do not edit another writer's artifact. Corrections identify what they supersede.
 
-No engineering-lead report is supplied by this setup. Create an optional `LATEST.md` only after a real report exists and has been read back at its commit. Silence is not evidence of receipt, execution, or runtime health.
+- [2026-10-08T233911Z](2026-10-08T233911Z.md), Kent/CSA preparation from hub documents. GaugeLink and NCP were not re-read. Publication in this index is not receipt by a separate runtime, and silence elsewhere is not evidence of execution or runtime health. Create or update `LATEST.md` only after this report has been read back at its commit.
 
 Final engineering-lead reports are published only in Engineering Terminal. DevLogs daily briefs may link to final reports; do not copy reports to Drive or NOS.
