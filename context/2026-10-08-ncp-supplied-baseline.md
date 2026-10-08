@@ -53,11 +53,37 @@ The uploaded technical reference is titled Notations Engineering Terminal. The N
 
 The technical reference lists next gates as acceptance requirements and says they are not gates claimed passed by that document. Interactive simulation around Blender, Godot, and Bevy is described there as a target. The same file says an existing Godot inspector is not general game-runtime control, and that a suspended-payload mechanic is a proposed case, not an additional runnable quickstart.
 
+## Checks run on 8 October 2026
+
+Python 3.12.3 on Linux parsed the uploaded `pyproject.toml` with the standard-library TOML reader.
+
+| Check | Result |
+| --- | --- |
+| Project name and version | `computational-instrumentation-workbench` `0.1.0` |
+| Console scripts | `ciw` → `ciw.cli:main`; `net` → `ciw.net:main`. No `ncp` script |
+| Core dependencies | `numpy==2.4.3`, `websockets==16.0` |
+| Documentation URL path `docs/quickstart.md` in this hub | Absent. This repository has no `src/` tree either |
+| Compose publish address | `127.0.0.1` is present. Command array is `ciw`, `serve`, `--bind`, `0.0.0.0`, `--resume`, `--output-dir`, `/data` |
+| Compose confinement | `read_only: true`, `cap_drop: ALL`, `no-new-privileges:true` are present |
+
+Core pins were installed in a fresh virtual environment and imported:
+
+```text
+python 3.12.3
+platform Linux-6.12.94+-x86_64-with-glibc2.39
+numpy 2.4.3
+websockets 16.0
+```
+
+That install is the two declared core dependencies only. It is not an installation of NCP, and it does not create the `net` or `ciw` commands.
+
 ## Not run
 
-- Clone of `atomtrapping/Notations-Control-Protocol`.
-- `python -m pip install .`, `net doctor`, `net catalog`, `net start`.
+- Clone of `atomtrapping/Notations-Control-Protocol`. A repeat of `gh repo clone` during this check still returned repository not found.
+- `python -m pip install .`, `net doctor --profile core`, `net catalog`, and `net start`.
 - `python -m pytest -q` and `python -m compileall -q src`. The `src/` tree was not in the upload.
+- The optional `plsr` extra and its git pin.
+- The compose service.
 - Any comparison of these bytes with commit `03740766…`, `26ffb9c…`, or `751d25cd…`.
 
-When a session can read the repository, check these six hashes against a named commit before treating the upload as that commit.
+When a session can read the repository, check these six hashes against a named commit before treating the upload as that commit. The core dependency pins above are already known to import on Python 3.12.3 for this Linux platform. The next command after a real checkout is the README quickstart, using a new output directory and retaining whatever `results/first-use-001/readiness.json` actually contains.
