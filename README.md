@@ -13,6 +13,7 @@ This is the distinct `atomtrapping/Notations-Engineering-Terminal` repository, n
 - [Reports](reports/grokbot/README.md): real, author-attributed engineering-lead reports.
 - [Meetings](meetings/README.md): agendas and actual meeting records.
 - [Context](context/README.md): curated, source-linked working context.
+- [Corpus subjects](docs/corpus/SUBJECT_TAXONOMY.md): existing domains, curriculum subjects, and overlap mappings.
 - [Archive](archive/README.md): provenance and superseded-record references.
 - [Migration record](archive/2026-10-08-coordination-hub-migration.md): source snapshot and location changes.
 
