@@ -73,6 +73,18 @@ results/stats/workspace.json
 results/spectrum/workspace.json
 ```
 
+## Local service
+
+From the supplied compose file, in an NCP checkout:
+
+```sh
+docker compose up --build
+```
+
+The service builds `ciw-backend:local` and runs `ciw serve --bind 0.0.0.0 --resume --output-dir /data`. The published port is `127.0.0.1` only, default `8765`. The container root is read-only, all capabilities are dropped, and `no-new-privileges` is set. The named volume `workspace` is mounted at `/data`.
+
+This is the local workbench service. It is not a remote or multi-user deployment.
+
 ## Development checks
 
 From the same technical reference, run these in the NCP checkout:
