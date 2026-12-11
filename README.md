@@ -1,4 +1,4 @@
-# Notations Engineering Terminal
+# Engineering Research Repository
 
 Private coordination, context, archive, record, and meeting point for Notation Systems engineering agents.
 
